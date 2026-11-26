@@ -1,12 +1,12 @@
 # Hello, I'm Duany Baró Menéndez! 👋
 
-As an AI Software Engineering Consultant with 10+ years of experience, I partner with companies to design, build, and scale intelligent, high-performance systems.
+As an AI Software Engineering Consultant with 15+ years of experience, I partner with companies to design, build, and scale intelligent, high-performance systems.
 
 My core strength lies in leveraging Python, Go, and Rust, underpinned by deep software architecture expertise and hands-on execution, to turn complex AI concepts into robust, production-ready solutions that create real business value.
 
 I specialize in translating ambitious business requirements into cutting-edge, cloud-native applications—particularly where AI/ML meets real-world constraints. This includes building AI-powered features, optimizing MLOps pipelines, and architecting distributed systems for real-time data processing.
 
-Whether the solution requires custom development or fast automation using low-code tools like n8n or Make, my focus remains on delivering scalable, maintainable, and results-oriented systems. I adapt the technology stack to the business need, not the other way around.
+Whether the solution requires custom development or fast automation using low-code tools like n8n, Zapier or Make, my focus remains on delivering scalable, maintainable, and results-oriented systems. I adapt the technology stack to the business need, not the other way around.
 
 I apply a “best-tool-for-the-job” approach:
 
@@ -68,7 +68,7 @@ I apply a “best-tool-for-the-job” approach:
 
 ## 🚀 What I'm Up To:
 
-- 🔭 Currently enhancing software solutions at UKG.
+- 🔭 Currently running DAF Smart Solutions: Zapier and n8n repairs, data integrations and AI tools.
 - 🌱 Deepening my Python, Golang, Rust, Java, Kotlin, and Vue expertise.
 - 👯 Eager to contribute to open-source projects and innovative teams.
 
