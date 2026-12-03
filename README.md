@@ -9,13 +9,14 @@ Lately most of that work is LLM agents built on Claude, where the model only doe
 ## Selected work
 
 - **[sessioncoach](https://github.com/macurandb/sessioncoach)** — Local CLI and dashboard that measures what Claude Code really costs from its transcripts, warns before a cold prompt-cache rewrite and backtests its figures against Claude Code's own cost counter. Python standard library only. [MÉTRICA: ahorro medido en tus propias sesiones]
-- **upwork-scout** (private) — Job-offer evaluator where scoring is deterministic Python over a YAML rubric pinned by golden tests; the LLM only extracts fields and drafts text, and every output is validated with pydantic before it is persisted. SQLite state with rubric and prompt hashes on each verdict.
-- **DAF Smart Solutions platform** (private) — Agentic platform in Rust (Axum + SQLx), a Go governance and identity service on Postgres, and a versioned NATS event-schema registry shared across services.
-- **[ai-agents-cookbook](https://github.com/macurandb/ai-agents-cookbook)** — Python agent patterns: ReAct, tool use, multi-agent routing, RAG and generator/reviewer loops.
+- **daf-forge** (private) — Platform for building and running LLM agents, in Rust with a split control plane and data plane. Includes an evaluation layer (golden sets, LLM-as-judge, RAG and safety metrics) that gates an agent before it is promoted, OIDC claim mapping and encrypted per-tenant secrets.
+- **daf-meta-hub** (private) — Messaging gateway in Go (WhatsApp, Instagram, Messenger, email) with hexagonal architecture. Webhook delivery with exponential-backoff retries, a per-URL circuit breaker and stored attempts for replay; idempotency keys, Redis rate limiting, JWT verification and AES-encrypted credentials.
+- **upwork-scout** (private) — Job-offer evaluator where scoring is deterministic Python over a YAML rubric pinned by golden tests; the LLM only extracts fields and drafts text, and every output is validated with pydantic before it is persisted.
+- **campaignguard** (private) — Ad-operations tool built around guardrails: dry run first, everything created paused, no deletes, a spend cap and an audit log for every change. It also reconciles the leads an ad produces against the ones that reach their destination.
 
 ## Stack
 
-Python · Go · SQL (PostgreSQL, SQLite, BigQuery) · Claude API & Claude Code · pydantic · pytest · FastAPI · AWS · GCP · Docker · Kubernetes · Terraform · GitHub Actions
+Python · Go · Rust · SQL (PostgreSQL, SQLite, BigQuery) · Claude API & Claude Code · pydantic · pytest · FastAPI · Redis · AWS · GCP · Docker · Kubernetes · Terraform · GitHub Actions
 
 ## Contact
 
